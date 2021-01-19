@@ -60,7 +60,7 @@ You'd better watch out if a *SNES* game applied it well though. It just looks re
   <img src="https://files.catbox.moe/d6qa2u.png">
 </p>
 
-Now, for something interesting.. Going forward, we are at a time where only the N64 had alpha blending. Granted, somewhat limited in scope! Its limited texture ram (2 MERE KILOBYTES) forced developers to mainly stick to 15-bit color assets and use other types of textures like palette-based ones and go nuts with them.
+Now, for something interesting.. Going forward, we are at a time where only the N64 had alpha blending. Granted, somewhat limited in scope! Its limited texture RAM (2 MERE KILOBYTES) forced developers to mainly stick to 15-bit color assets and use other types of textures like palette-based ones and go nuts with them.
 
 <p align="center">
   <img src="https://files.catbox.moe/t4jibv.jpg">
@@ -84,5 +84,19 @@ Now, the Playstation is a console I know much more from this era to talk about. 
   <img src="https://files.catbox.moe/7719cv.gif">
 </p>
 
-*PSX Harvest Moon screenshot with the second blend mode, subtracting color from the framebuffer, generating a pleasing fade to black*
+*PSX Harvest Moon [screenshot](https://retrocomputing.stackexchange.com/questions/17559/what-causes-that-organic-fade-to-black-effect-in-classic-video-games) with the second blend mode, subtracting color from the framebuffer, generating a pleasing fade to black*
+
+What's interesting with *PSX* dithering is that it's an option right from the GPU! Once enabled, all things you draw recieve an overlay of a [bayer matrix dither](https://en.wikipedia.org/wiki/Ordered_dithering), softening up things nicely. Whilst the GPU could actually generate ***24-bit color***, it took up too much space in the framebuffer (remember *Hold-And-Modify* from the ***Amiga***?) and thus was used very sparingly.
+
+<p align="center">
+  <img src="https://files.catbox.moe/zumchk.png">
+</p>
+
+<p align="center">
+  <img src="https://files.catbox.moe/ycj9v1.png">
+</p>
+
+*PSX dithering as emulated by one of Monroe Framework's shaders. Above is the 15-bit output, below is that output with dithering.*
+
+I hope this document has piqued your interest on how developers made the most out of hardware to make games look very pretty. I recommend checking out websites such as [Architecture of Consoles](https://www.copetti.org/writings/consoles/) for technical information on the specific old console you liked! And inform me about how helpful this was, I hope to improve it in the future. Have a great time!
 
