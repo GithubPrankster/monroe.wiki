@@ -14,7 +14,7 @@ A long time ago, graphics in computers were quite rudimentary. Their range of co
 
 [The Legend of Beeb I, a simple game of mine utilizing the 4-bit palette](https://unevenprankster.itch.io/the-legend-of-beeb-1)
 
-This was most useful for businesses, editing all those spreadsheets and charts and not needing big color. However computer enthusiasts thought if there was a manner to have a lot of color than merely 16 entries. They noticed that when utilizing [composite video](https://en.wikipedia.org/wiki/Composite_video) output, the degraded quality of the signal's separation of light information and color information would result in [strange color artifacts](https://en.wikipedia.org/wiki/Composite_artifact_colors). By creating dot patterns, they managed to obtain color output that even a few popular games supported.
+This was most useful for businesses, editing all those spreadsheets and charts and not needing big color. However computer enthusiasts thought about there being a way to have more color than merely 16 palette hardware entries. They noticed that when utilizing [composite video](https://en.wikipedia.org/wiki/Composite_video) output, the degraded quality of the signal's separation of light information and color information would result in [strange color artifacts](https://en.wikipedia.org/wiki/Composite_artifact_colors). By creating dot patterns from the CGA palette, they managed to obtain unique color output that even a few popular games supported.
 
 <p align="center">
   <img src="https://files.catbox.moe/nplaug.png">
@@ -68,7 +68,7 @@ Now, for something interesting.. Going forward, we are at a time where only the 
 
 *Sin and Punishment, a N64 game from around the end of its lifetime*
 
-On the side of Sega, things weren't exactly the best. They messed up big time with the poor *Sega Saturn* and a lack of games interesting to the public. Developers spoke very harshly of the machine, due to it being hillariously complex (2 CPUS, *2 GRAPHICS UNITS*, ***A MOTOROLA 68K SOUND PROCESSOR***, there's also CDs yay) but one interesting thing was that it could do blending. *Sort of.* There's a [pretty good article](https://mattgreer.dev/articles/sega-saturn-and-transparency/) on this by Matt Greer, but the gist is that the first graphics unit could have pixels from sprites set for blending with the second unit's layers, but emphasis on *set*! 
+On the side of Sega, things weren't exactly the best. They messed up big time with the poor *Sega Saturn* and a lack of games interesting to the public. Developers spoke very harshly of the machine, due to it being hillariously complex (2 CPUS, *2 GRAPHICS UNITS*, ***A MOTOROLA 68K SOUND PROCESSOR***, there's also CDs yay) but one interesting thing was that it could do blending. *Sort of.* There's a [pretty good article](https://mattgreer.dev/articles/sega-saturn-and-transparency/) on this by *Matt Greer*, but the gist is that the first graphics unit could have pixels from sprites set for blending with the second unit's layers, but emphasis on *set*! 
 
 Drawing a sprite above this data overrides it, and drawing this data above a sprite will pretty much eat up what was there. It was easier instead to work with setting sprites as *meshes*, dithering the sprite output by half, which would look pretty ok on a television, but nowadays looks a tad weird.
 
@@ -78,7 +78,7 @@ Drawing a sprite above this data overrides it, and drawing this data above a spr
 
 *With some blurring, the blending is more akin to the Playstation version, though I'm not sure I'd like to play MM like that. Mesh is fine.*
 
-Now, the Playstation is a console I know much more from this era to talk about. There was no alpha blending as mentioned, but 16-bit colors could have their highest bit, the *semi-transparency bit*, set to let the *GPU* know to blend the color with the current [framebuffer](https://en.wikipedia.org/wiki/Framebuffer) using 1 of 4 different functions. These range from simply adding or subtracting together to doing those same with either the color or both the framebuffer and color being darkened. Pretty strange, and somewhat tricky to emulate, but fairly neat.
+Now, the Playstation is a console I know much more from this era to talk about. There was no alpha blending as mentioned, but 16-bit colors could have their highest bit, the *semi-transparency bit*, set to let the *GPU* know to blend the color with the current [framebuffer](https://en.wikipedia.org/wiki/Framebuffer) using 1 of 4 different functions. These range from simply adding or subtracting together framebuffer and color to doing those same with either the color or both the framebuffer and color being darkened. Pretty strange, and in one instance tricky to emulate, but fairly neat.
 
 <p align="center">
   <img src="https://files.catbox.moe/7719cv.gif">
