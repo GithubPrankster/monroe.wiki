@@ -1,0 +1,1 @@
+![Minesign](https://files.catbox.moe/2xbt37.png)
